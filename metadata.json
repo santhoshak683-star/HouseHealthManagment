@@ -1,0 +1,6 @@
+{
+  "name": "Patient Vitals Dashboard",
+  "description": "A 30-day health overview and tracking dashboard for patient vitals.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
